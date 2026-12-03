@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: portfolio-selena-ruiz-diaz
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python servidor_portfolio.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
